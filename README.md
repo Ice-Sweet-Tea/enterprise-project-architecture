@@ -27,6 +27,7 @@ Vue3 + Spring Boot 企业级项目架构规范 Skill。
 ### Frontend
 
 推荐 Vue3 项目结构：
+```text
 src
 ├── api
 ├── components
@@ -36,12 +37,13 @@ src
 ├── types
 ├── utils
 └── views
-
+```
 
 
 ### Backend
 
 推荐 Spring Boot 模块结构：
+```text
 com.company.project
 
 ├── common
@@ -50,10 +52,11 @@ com.company.project
 ├── user
 ├── order
 └── product
-
+```
 
 
 业务模块：
+```text
 user
 
 ├── controller
@@ -62,7 +65,7 @@ user
 ├── entity
 ├── dto
 └── vo
-
+```
 
 
 ## Refactoring
@@ -98,12 +101,13 @@ user
 
 
 ## Structure
+```text
 enterprise-project-architecture
 
 ├── SKILL.md
 ├── README.md
 └── LICENSE
-
+```
 
 
 ## License
