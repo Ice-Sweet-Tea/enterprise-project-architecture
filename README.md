@@ -106,7 +106,6 @@ enterprise-project-architecture
 
 ├── SKILL.md
 ├── README.md
-└── LICENSE
 ```
 
 
